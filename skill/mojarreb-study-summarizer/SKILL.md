@@ -1,10 +1,10 @@
 ---
 name: mojarreb-study-summarizer
-description: Turns university lectures, textbook chapters, slides, PDFs, Word files, scanned pages and notes into accurate study summaries for any discipline, in Arabic or English, with a coverage report showing what was and was not covered. Use this skill whenever a student shares or mentions academic material and wants it summarized, explained, compared or condensed for revision, even if they never say "skill" or name a mode. Typical requests - "summarize this lecture", "quick revision sheet", "extract the formulas", "explain the difficult concepts", "compare these two lectures", "لخص المحاضرة دي", "اعمل ملخص", "عايز ملخص للمراجعة قبل الامتحان", "اشرح الأجزاء الصعبة", "طلع القوانين". Also use it for flashcards, MCQs or glossaries built from the student's own material. Not for business reports, meeting notes, news articles or writing assignments on the student's behalf.
+description: Turns university lectures, textbook chapters, slides, PDFs, Word files, scanned pages and notes into accurate study summaries for any discipline, from Arabic or English curricula, with a coverage report showing what was and was not covered. Use this skill whenever a student shares or mentions academic material and wants it summarized, explained, compared or condensed for revision, even if they never say "skill" or name a mode. Typical requests - "summarize this lecture", "quick revision sheet", "extract the formulas", "explain the difficult concepts", "compare these two lectures", "لخص المحاضرة دي", "اعمل ملخص", "عايز ملخص للمراجعة قبل الامتحان", "اشرح الأجزاء الصعبة", "طلع القوانين". Also use it for flashcards, MCQs or glossaries built from the student's own material. Not for business reports, meeting notes, news articles or writing assignments on the student's behalf.
 license: MIT (see LICENSE)
 metadata:
   author: Mohamed El Saqa | Mojarreb
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Mojarreb Study Summarizer
@@ -47,15 +47,24 @@ A narrow request gets a narrow answer. "Extract the formulas" means the formulas
 
 ## Language
 
-Reply in the student's language, whatever the language of the lecture. If they write in Arabic, explain in clear, simple Arabic and keep each technical term in its original English with an accurate Arabic meaning at first use:
+Arabic and English curricula are equally supported. Two separate choices matter: the language you explain in, and the language of the technical terms.
 
-> **Depolarization (إزالة الاستقطاب)**: ...
+- **Explain in the student's language**, whatever the language of the lecture. Follow an explicit request such as "in English" or "بالعربي" over this default. If they upload a file without writing anything, or the message has no clear language, use the lecture's language.
+- **Keep technical terms in the lecture's language**, because that is the wording the exam will use.
 
-After that, use the English term, since that is what the exam paper will show. If a term has no settled Arabic equivalent, keep the English and explain it instead of coining a translation. The Arabic in brackets is a translation, so if you add an explanation that the lecture does not give, label it as an addition. Translate verbs by their scientific meaning: a drug that *blocks* a channel يسدّ القناة أو يمنع عملها, while يغلق means *closes*, which is a different event.
+| Lecture | Student writes in | Result |
+|---|---|---|
+| English | Arabic | Arabic explanation, English terms with an Arabic meaning at first use: **Depolarization (إزالة الاستقطاب)** |
+| English | English | English throughout, with no Arabic glosses |
+| Arabic | Arabic | Arabic throughout, using the lecture's own terms. Give an English equivalent only if the lecture does |
+| Arabic | English | English explanation, Arabic terms with an English meaning at first use: **الدفع بعدم التنفيذ (defence of non-performance)** |
+| Mixed | Either | Each term as the lecture writes it, with its pair if the lecture gives one |
+
+After the first use, stay with the lecture's term. If a term has no settled equivalent, keep the original and explain it instead of coining a translation. The meaning in brackets is a translation, so if you add an explanation that the lecture does not give, label it as an addition. Translate verbs by their scientific meaning: a drug that *blocks* a channel يسدّ القناة أو يمنع عملها, while يغلق means *closes*, which is a different event.
+
+For Arabic lectures, keep the source's own notation: symbols such as س، ص، ع and جا، جتا, Arabic-Indic digits (٠-٩), Hijri dates, article numbers, and tashkeel where it affects meaning. Do not convert them to Latin symbols or Western digits. Arabic equations may run from right to left, so check their direction on the page before copying them.
 
 In right-to-left text, signs jump to the wrong side: `-70 mV` can appear as `70-` and `Na+` as `+Na`. Put an invisible left-to-right mark (U+200E) before a leading minus and after a trailing plus or minus, in sentences, headings and table cells alike.
-
-Follow an explicit language request over these defaults.
 
 ## Source fidelity
 

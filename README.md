@@ -14,7 +14,7 @@
 
 ### لمن هذا الاسكيل؟
 
-لطلاب الجامعة في كل التخصصات: الطب والعلوم الصحية، والهندسة والرياضيات، والعلوم، والحاسبات، والتجارة، والحقوق، والآداب والعلوم الإنسانية، واللغات.
+لطلاب الجامعة في كل التخصصات، سواء كان المنهج بالعربية أو بالإنجليزية أو بالاثنين معًا: الطب والعلوم الصحية، والهندسة والرياضيات، والعلوم، والحاسبات، والتجارة، والحقوق، والآداب والعلوم الإنسانية، واللغات.
 
 ### ماذا يفعل؟
 
@@ -28,7 +28,14 @@
 
 - **يلتزم بالمصدر:** لا يضيف معلومة من خارج المحاضرة إلا بعلامة واضحة تقول إنها إضافة.
 - **تقرير تغطية:** جدول في نهاية الملخص يوضح حالة كل جزء: مغطى، أو مختصر، أو يحتاج مراجعة، أو غير مقروء، أو لم يُعالج.
-- **المصطلحات:** الشرح بالعربية مع الاحتفاظ بالمصطلح الإنجليزي ومعناه، مثل Depolarization (إزالة الاستقطاب).
+- **المناهج العربية والإنجليزية:** الشرح يكون بلغتك أنت، والمصطلحات تبقى بلغة المحاضرة لأنها لغة الامتحان:
+
+| لغة المحاضرة | تكتب بالعربية | تكتب بالإنجليزية |
+|---|---|---|
+| إنجليزية | شرح بالعربية مع المصطلح الإنجليزي ومعناه، مثل Depolarization (إزالة الاستقطاب) | ملخص بالإنجليزية بالكامل |
+| عربية | ملخص بالعربية بالكامل بمصطلحات المحاضرة ورموزها، مثل جا وجتا | شرح بالإنجليزية مع المصطلح العربي ومعناه |
+
+  لو أردت لغة معينة، اكتبها في طلبك، مثل «لخصها بالإنجليزي».
 - **القوانين والمعادلات:** تُنقل كما هي مع الرموز والوحدات والشروط، وأي معادلة غير واضحة يُنبَّه إليها بدلًا من تخمينها.
 - **الجداول والرسومات:** يشرح المهم منها إذا كانت البيئة تسمح بقراءة الصفحات بصريًا.
 - **التناقضات:** إذا ذكرت المحاضرة معلومتين متعارضتين، يعرض الاثنتين مع مكان كل منهما.
@@ -39,7 +46,7 @@
 
 **1. فعّل تنفيذ الكود وإنشاء الملفات.** من Settings ثم Capabilities، شغّل **Code execution and file creation** (قد يظهر عندك باسم Create and edit files). في حسابات Team و Enterprise قد يحتاج مدير المؤسسة إلى تفعيله مع Skills.
 
-**2. حمّل ملف الاسكيل.** افتح [mojarreb-study-summarizer-v1.0.0.zip](dist/mojarreb-study-summarizer-v1.0.0.zip) واضغط زر التحميل (Download raw file). لا تفك ضغط الملف.
+**2. حمّل ملف الاسكيل.** افتح [mojarreb-study-summarizer-v1.1.0.zip](dist/mojarreb-study-summarizer-v1.1.0.zip) واضغط زر التحميل (Download raw file). لا تفك ضغط الملف.
 
 > ⚠️ لا تستخدم زر **Code ← Download ZIP** الأخضر، لأنه يحمّل المشروع كله وليس الاسكيل، ولن يعمل عند رفعه.
 
@@ -67,7 +74,7 @@
 - «قارنلي بين المحاضرتين دول»
 - «اعمل 10 أسئلة اختياري على المحاضرة»
 
-أمثلة كاملة من تشغيل فعلي للاسكيل: [فسيولوجي](examples/physiology-example.md)، [هندسة](examples/engineering-example.md)، [علوم إنسانية](examples/humanities-example.md).
+أمثلة كاملة من تشغيل فعلي للاسكيل: [فسيولوجي](examples/physiology-example.md)، [هندسة](examples/engineering-example.md)، [علوم إنسانية](examples/humanities-example.md)، [قانون بمنهج عربي](examples/arabic-law-example.md).
 
 ### الصيغ المدعومة وحدودها
 
@@ -113,7 +120,7 @@ Created by **Mohamed El Saqa | Mojarreb**
 
 ### Who it is for
 
-University students in any discipline: medicine and health, engineering and mathematics, sciences, computing, business, law, humanities, social sciences and languages.
+University students in any discipline, with Arabic, English or mixed curricula: medicine and health, engineering and mathematics, sciences, computing, business, law, humanities, social sciences and languages.
 
 ### What it does
 
@@ -125,7 +132,7 @@ University students in any discipline: medicine and health, engineering and math
 
 - **Source-based:** anything not in your material is labelled as an addition.
 - **Coverage report:** every section is marked Covered, Condensed, Needs review, Unreadable or Not processed.
-- **Bilingual terminology:** Arabic explanations that keep the English technical terms.
+- **Arabic and English curricula:** explanations follow your language, and technical terms stay in the lecture's language, because that is what the exam uses. An English lecture requested in English gives an all-English summary, and an Arabic lecture requested in Arabic gives an all-Arabic one. Ask for a specific language to override this.
 - **Formulas:** copied with their symbols, units and conditions. Unreadable equations are flagged, not guessed.
 - **Tables and diagrams:** explained when the environment can view pages visually.
 - **Contradictions:** both statements are shown, with their locations.
@@ -135,7 +142,7 @@ University students in any discipline: medicine and health, engineering and math
 ### Install in Claude.ai
 
 1. **Enable code execution and file creation.** Go to Settings > Capabilities and turn on **Code execution and file creation** (it may appear as *Create and edit files*). On Team and Enterprise plans, an admin may need to enable this and Skills.
-2. **Download the Skill.** Open [mojarreb-study-summarizer-v1.0.0.zip](dist/mojarreb-study-summarizer-v1.0.0.zip) and click *Download raw file*. Do not unzip it.
+2. **Download the Skill.** Open [mojarreb-study-summarizer-v1.1.0.zip](dist/mojarreb-study-summarizer-v1.1.0.zip) and click *Download raw file*. Do not unzip it.
    > ⚠️ Do not use the green **Code > Download ZIP** button. It downloads the whole repository, which will not work as a Skill.
 3. **Upload it** through whichever route your account shows:
    - **Plugins > Add > Upload plugin**
@@ -158,7 +165,7 @@ Button names follow the [official help page](https://support.claude.com/en/artic
 - "Compare these two lectures."
 - "Make 15 flashcards from chapter 3."
 
-Full examples from real runs: [physiology](examples/physiology-example.md), [engineering](examples/engineering-example.md), [humanities](examples/humanities-example.md). See also the [test cases](examples/test-cases.md).
+Full examples from real runs: [physiology](examples/physiology-example.md), [engineering](examples/engineering-example.md), [humanities](examples/humanities-example.md), [Arabic law](examples/arabic-law-example.md). See also the [test cases](examples/test-cases.md).
 
 ### Supported formats and limitations
 

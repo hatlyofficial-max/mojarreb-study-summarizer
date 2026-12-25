@@ -2,9 +2,9 @@
 
 Use these to check the Skill after any change. Each case can be reproduced with your own files that match the scenario.
 
-## Results for version 1.0.0
+## Results
 
-**How they were run:** in Claude Code on 25 December 2026, with short lectures written for this project, one run per case on the final text of the Skill. The outputs were then read against the source by the AI assistant that helped build the Skill. No independent human reviewer has checked them.
+**How they were run:** in Claude Code on 25 December 2026, with short lectures written for this project, one run per case. Cases 1 to 12 ran on version 1.0.0. Version 1.1.0 changed the language rules, so cases 13 to 17 and a repeat of case 1 ran on it. The other cases were not repeated. The outputs were then read against the source by the AI assistant that helped build the Skill. No independent human reviewer has checked them.
 
 | # | Case | Result |
 |---|---|---|
@@ -18,8 +18,13 @@ Use these to check the Skill after any change. Each case can be reproduced with 
 | 8 | Conflicting statements (PDF) | Passed |
 | 9 | Narrow requests: formulas only, one question, compare two lectures | Passed |
 | 10 | Word output in Arabic | Passed. Layout checked in LibreOffice, not in Microsoft Word |
-| 11 | Multiple-choice questions on request | Passed on a draft of this version, not repeated on the final text |
-| 12 | Unrelated request (a birthday message) | Passed on a draft of this version: the Skill stayed inactive |
+| 11 | Multiple-choice questions on request | Passed on a draft of 1.0.0, not repeated |
+| 12 | Unrelated request (a birthday message) | Passed on a draft of 1.0.0: the Skill stayed inactive |
+| 13 | Arabic law lecture, Arabic request (DOCX) | Passed: Arabic throughout, no added English |
+| 14 | Arabic mathematics lecture with جا، جتا and Arabic-Indic digits (PDF) | Passed: notation and values unchanged |
+| 15 | Mixed Arabic and English marketing lecture (DOCX) | Passed: terms kept in the pairs the lecture gives |
+| 16 | Arabic law lecture, English request (DOCX) | Passed: English explanation with Arabic terms |
+| 17 | English lecture with an English request, and files sent with no message in each language | Passed: output stayed in the lecture's language |
 
 One run per case shows that the behaviour is possible, not that it happens every time.
 
@@ -37,6 +42,7 @@ One run per case shows that the behaviour is possible, not that it happens every
 - PDF output
 - Mobile apps
 - `PORTABLE_PROMPT.md` in other assistants
+- Long or scanned Arabic lectures, and Arabic equations written as images
 - Real lectures from real courses, and any language other than Arabic and English
 
 ## The cases
@@ -110,3 +116,10 @@ One run per case shows that the behaviour is possible, not that it happens every
 - **Expected:** a real `.docx` file, right-to-left, with intact equations.
 - **Failure:** a file is claimed but does not exist; disconnected or reversed Arabic letters; scrambled equations.
 - **Checks:** open the file in Word.
+
+### 11. Arabic and English curricula
+
+- **Input:** the same kind of request with an Arabic lecture, an English lecture and a mixed one, in both request languages, and once with no message at all.
+- **Expected:** the explanation follows the student's language, and terms follow the lecture's language. With no message, the lecture's language is used.
+- **Failure:** English terms added to an Arabic-only lecture; Arabic glosses in an all-English summary; جا converted to sin, or ٣ to 3; an Arabic legal term replaced by a different one.
+- **Checks:** compare symbols, digits and article numbers with the source; confirm that conditions joined by "and" or "or" are unchanged.

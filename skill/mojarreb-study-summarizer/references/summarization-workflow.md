@@ -38,6 +38,8 @@ Use whatever reading tools the environment has. None of them is required, and no
 | DOCX | Equations, text boxes, footnotes and comments are dropped | Check these separately |
 | TXT, Markdown | No page numbers | Cite headings |
 
+Extracted Arabic text can come out reversed, with disconnected or missing letters, or with table columns in the opposite order. If a sentence does not read naturally, view the page as an image instead of repairing the words by guesswork.
+
 If a format cannot be opened, say so and suggest one practical alternative: export to PDF, paste the text, or send clear photos of the pages.
 
 If the environment shows you only text and the document clearly refers to figures ("see the diagram below"), report those figures as **Not processed**. Do not describe them from the surrounding text as if you had seen them.

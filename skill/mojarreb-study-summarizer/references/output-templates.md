@@ -1,6 +1,6 @@
 # Output templates
 
-These are starting points. Drop headings that have no content, rename them to suit the subject, and never pad a section to fill the template. Headings follow the student's language.
+These are starting points. Drop headings that have no content, rename them to suit the subject, and never pad a section to fill the template. Headings follow the language of the summary; the Arabic headings below have direct English equivalents.
 
 ## Contents
 
@@ -88,6 +88,8 @@ Aim for one or two screens for a normal lecture. Use short bullets, but keep eve
 | Term | المعنى بالعربية | Definition from the source | Location |
 |---|---|---|---|
 | Depolarization | إزالة الاستقطاب | ... | slide 6 |
+
+The table above suits an English lecture. For an Arabic lecture, use `المصطلح | التعريف من المصدر | المكان`, and add an English column only if the lecture gives English terms or the student asks. For an English-speaking student, use `Term | Definition | Location`.
 
 Include terms the student needs to know for this material, not every English word.
 

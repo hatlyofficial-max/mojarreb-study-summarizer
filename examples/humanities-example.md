@@ -2,7 +2,7 @@
 
 A Word document that compares three philosophers. The student says they do not understand the difference, so the Skill chose the Detailed mode.
 
-The lecture was written for this project as test material. It is not taken from a real course, so do not study from it. The output below is unedited and comes from one run of the Skill in Claude Code. Your results will differ in wording.
+The lecture was written for this project as test material. It is not taken from a real course, so do not study from it. The output below is unedited and comes from one run of version 1.0.0 in Claude Code. Your results will differ in wording.
 
 ## Request
 

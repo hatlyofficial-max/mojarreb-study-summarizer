@@ -19,7 +19,7 @@ Read the section that matches the material. For mixed subjects, such as biostati
 
 - Write mechanisms as numbered cause-and-effect steps: trigger, response, result.
 - For a disease, follow the source's own order where it has one. Otherwise use definition, cause, mechanism, features, investigation, management, and leave out headings the source does not cover.
-- Keep Latin, Greek and English terms and their abbreviations, expanded at first use.
+- Keep technical terms as the lecture writes them, with abbreviations expanded at first use.
 - Tables work well for pairs that are easy to confuse, such as sympathetic and parasympathetic.
 - Copy doses, thresholds and reference ranges exactly, and never fill in a missing one.
 - The output is study material. If the student asks about treating a real person, direct them to a qualified clinician.

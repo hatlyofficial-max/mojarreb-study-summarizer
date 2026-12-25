@@ -16,7 +16,7 @@ The second direction is easy to skip and is where fabricated content gets caught
 | 1 | Essential concepts are present |
 | 2 | Definitions keep their full meaning, with no dropped condition |
 | 3 | Formulas, symbols, signs, exponents, values and units match the source |
-| 4 | Technical terms are kept and used consistently |
+| 4 | Technical terms are in the lecture's language and used consistently |
 | 5 | Exceptions, conditions and qualifiers (*only*, *unless*, *usually*) survived |
 | 6 | Lists and classifications have the same number of members as in the source |
 | 7 | Nothing is invented |
